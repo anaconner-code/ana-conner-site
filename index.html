@@ -133,13 +133,13 @@ button{font:inherit;color:inherit;cursor:pointer}
     </article>
     <article>
       <button class="shot" style="--g:linear-gradient(#56648a,#8d98b3)" type="button" data-video="" aria-label="Play a preview of Minas Lórien">
-        <svg class="art" viewBox="0 0 200 260" aria-hidden="true"><g fill="#F6E9BE"><circle class="star" style="--d:0" cx="22" cy="30" r="2.8"/><circle class="star" style="--d:.3" cx="66" cy="14" r="2"/><circle class="star" style="--d:.6" cx="140" cy="22" r="2.6"/><circle class="star" style="--d:.2" cx="182" cy="8" r="2"/><circle class="star" style="--d:.8" cx="30" cy="236" r="2"/><circle class="star" style="--d:.5" cx="92" cy="248" r="2.6"/></g>
-        <image href="img/minas-lorien-icon.png" x="10" y="40" width="180" height="180"/></svg><span class="play">Play</span></button>
+        <svg class="art" viewBox="0 0 200 260" aria-hidden="true"><g fill="#F6E9BE"><circle class="star" style="--d:0" cx="22" cy="24" r="2.8"/><circle class="star" style="--d:.3" cx="66" cy="14" r="2"/><circle class="star" style="--d:.6" cx="140" cy="22" r="2.6"/><circle class="star" style="--d:.2" cx="182" cy="8" r="2"/><circle class="star" style="--d:.8" cx="30" cy="236" r="2"/><circle class="star" style="--d:.5" cx="92" cy="248" r="2.6"/></g>
+        <image href="img/minas-lorien-icon.png" x="10" y="34" width="180" height="180"/></svg><span class="play">Play</span></button>
       <h3>Minas Lórien</h3><p>A private vault for wins and the things that inspire me, so good work isn't lost by review season.</p>
     </article>
     <article>
       <button class="shot" style="--g:#4B3260" type="button" data-video="" aria-label="Play a preview of Surrender Novena">
-        <svg class="art" id="candles" viewBox="16 18 168 186" aria-hidden="true"></svg><span class="play">Play</span></button>
+        <svg class="art" viewBox="0 0 200 260" aria-hidden="true"><clipPath id="sn"><rect x="10" y="34" width="180" height="180" rx="40"/></clipPath><image href="img/surrender-novena-icon.png" x="10" y="34" width="180" height="180" clip-path="url(#sn)"/><g id="candles"></g></svg><span class="play">Play</span></button>
       <h3>Surrender Novena</h3><p>A nine-day prayer in large print, made for phones. I built it for my mom first.</p>
     </article>
   </div>
@@ -242,8 +242,8 @@ footer{background:var(--fir);color:#C3CCC5;padding:22px max(4vw,18px);font-size:
   // Nine candles, one for each day of the novena
   const f = [];
   for (let i = 0; i < 9; i++) {
-    const x = 34 + (i % 3) * 66, y = 62 + Math.floor(i / 3) * 62;
-    f.push(`<rect x="${x - 9}" y="${y - 12}" width="18" height="26" rx="3" fill="#fff"/><rect x="${x + 3}" y="${y - 12}" width="6" height="26" rx="3" fill="#E3D3B4"/><path class="fl" style="--d:${i}" d="M${x} ${y - 36}q11 13 0 21q-11-8 0-21z" fill="#F0B14A"/>`);
+    const x = 20 + i * 20;
+    f.push(`<rect x="${x - 4}" y="242" width="8" height="16" rx="1.5" fill="#fff"/><path class="fl" style="--d:${i}" d="M${x} 227q6.5 7.5 0 12.5q-6.5-5 0-12.5z" fill="#F0B14A"/>`);
   }
   document.getElementById('candles').innerHTML = f.join('');
 
