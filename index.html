@@ -126,7 +126,7 @@ button{font:inherit;color:inherit;cursor:pointer}
       <a class="go" href="https://github.com/anaconner-code/sorter-app">See the code</a>
     </article>
     <article>
-      <button class="shot" style="--g:#3C5A4C" type="button" data-video="" aria-label="Play a preview of Mira"><span class="phone">
+      <button class="shot" style="--g:#3C5A4C" type="button" data-video="video/mira.mp4" aria-label="Play a preview of Mira"><span class="phone">
         <img class="on mid" src="img/mira-cover.jpg" alt=""><img class="mid" src="img/mira-light.jpg" alt=""><img class="mid" src="img/mira-dark.jpg" alt=""></span><span class="play">Play</span></button>
       <h3>Mira</h3><p>A small present, every day: a public-domain painting, a few kind words and a creative prompt.</p>
       <a class="go" href="https://small-present-six.vercel.app">Open the app</a>
@@ -258,7 +258,7 @@ footer{background:var(--fir);color:#C3CCC5;padding:22px max(4vw,18px);font-size:
         let v = b.querySelector('video');
         if (!v) { v = document.createElement('video'); v.src = b.dataset.video; v.muted = v.playsInline = true; v.className = 'on';
           let ph = b.querySelector('.phone'); if (!ph) { ph = document.createElement('span'); ph.className = 'phone'; b.querySelector('.art').replaceWith(ph); }
-          ph.append(v); v.onended = () => label.textContent = 'Replay'; }
+          show(-1); ph.style.background = '#10131f'; ph.append(v); v.onended = () => label.textContent = 'Replay'; }
         if (v.paused) { v.play().catch(() => {}); label.textContent = 'Pause'; } else { v.pause(); label.textContent = 'Play'; }
         return;
       }
