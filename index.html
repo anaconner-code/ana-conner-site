@@ -63,7 +63,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   <div class="hero">
     <div>
       <h1>I make sense of the middle.</h1>
-      <p class="lede">Twenty years in B2B tech marketing taught me to spot what matters. Now I use AI to do more of it.</p>
+      <p class="lede">I'm the connecting glue between company strategy, research, business goals and the messages small and medium businesses see.</p>
       <a class="btn" href="#apps">See what I've built</a>
     </div>
     <div class="stage" id="stage">
@@ -85,12 +85,18 @@ button{font:inherit;color:inherit;cursor:pointer}
 .photo{aspect-ratio:4/5;border-radius:14px;overflow:hidden}
 .photo img{width:100%;height:100%;object-fit:cover}
 .me h2{font-size:clamp(28px,3.4vw,42px);margin-bottom:14px}.me p{font-size:19px;max-width:62ch}
+.taught{grid-column:1/-1;margin-top:clamp(8px,2vw,24px)}.me .taught h3{font-size:clamp(22px,2.2vw,28px);margin-bottom:18px}
+.taught ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px)}
+.taught li{border-top:3px solid var(--gold);padding-top:14px;font-size:19px;line-height:1.4;text-wrap:balance}
+@media(max-width:700px){.taught ul{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.me .in{grid-template-columns:minmax(0,1fr)}.photo{width:220px}}
 </style>
 <section class="band me"><div class="in">
   <div class="photo" id="photo"><img src="img/ana-polished-light.jpg" alt="Ana Conner, smiling, with long dark hair and a black cardigan"></div>
   <div><h2>Hi, I'm Ana.</h2>
-  <p>I'm a content and messaging strategist in the Austin area, with Salvadoran roots. I make good things better, ask a lot of questions, and translate between the people with the data and the people writing the message.</p></div>
+  <p>I'm a content and messaging strategist in the Austin area, with Salvadoran roots. I turn strategy into tactics: advertising, events, talking points, visual creative and sales enablement.</p></div>
+  <div class="taught"><h3>What twenty years in B2B tech marketing taught me</h3>
+  <ul><li>Curiosity is what helps me pivot and adapt.</li><li>Simplifying has to be intentional.</li><li>If we don't communicate things, why even do them?</li></ul></div>
 </div></section>
 
 <style>
@@ -117,7 +123,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 </style>
 <section class="band apps" id="apps"><div class="in">
   <h2>Apps I shipped with the help of Claude</h2>
-  <p class="intro">I'm not a developer. I decide what's needed and what good looks like, Claude writes most of the code, and I review every change. Then my family tests it, and I keep what they actually use.</p>
+  <p class="intro">Every app starts with me: a need, a vision and a possible solution. Then Claude and I investigate, iterate and launch. I'm not a developer, so Claude writes most of the code. My family tests it, and I keep what they actually use.</p>
   <div class="shots">
     <article>
       <button class="shot" style="--g:#6E2A35" type="button" data-video="video/sorter.mp4" aria-label="Play a preview of Sorter"><span class="phone">
@@ -174,14 +180,14 @@ button{font:inherit;color:inherit;cursor:pointer}
 
     <div class="panel ai" id="p-ai" hidden>
       <article><h3>Content review assistant</h3><p>An AI project loaded with our audience research. It checks drafts for fit and blind spots.</p></article>
-      <article><h3>Self-serve data</h3><p>I used to rely on another team to pull data. Now I use internal AI tools to write SQL, join tables and run the queries myself.</p></article>
+      <article><h3>Self-serve data</h3><p>I never thought I'd be able to do this. I used to ask another team and wait weeks for answers. Now I can use AI to pull my own SQL queries. It would have been impossible without a mentor at work, who shared tables, knowledge bases and best practices.</p></article>
       <article><h3>Messaging plans with AI</h3><p>I use AI to turn research and goals into a half-year messaging plan, then edit it into something a team can run.</p></article>
     </div>
     <div class="panel mkt" id="p-mkt" hidden>
       <article><h3>Client messaging, now</h3><p>I write and shape messaging for small and medium business customers across North America.</p></article>
       <article><h3>Email reach, 3% to 37%</h3><p>Fixed the signup and data process behind a key audience with a cross-functional team, over two years.</p></article>
       <article><h3>Smarter lead targeting</h3><p>Reworked how campaigns were targeted to use machine learning, balancing precision and reach.</p></article>
-      <article><h3>Tech Refresh insights</h3><p>Led insights for a global tech refresh program and learned where the real answers live.</p></article>
+      <article><h3>Tech Refresh insights</h3><p>Led insights for a global tech refresh program. Escalations went from about three a week to one or two a quarter.</p></article>
     </div>
     <div class="panel agt" id="p-agt" hidden>
       <article><h3>Guy, my assistant agent</h3><p>Part assistant, part commonplace book. I message him on Telegram, and he compiles my notes, to-dos, reminders and interesting facts. He runs on my own private server and handles scheduled work while I'm away.</p></article>
